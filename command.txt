@@ -7,5 +7,7 @@ git add .
 # every time on change something
 git commit -m "first commit"
 git branch -M main
+
+#one time 
 git remote add origin https://github.com/himelkubi/my-first-github.git
 git push -u origin main
